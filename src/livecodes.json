@@ -1,0 +1,32 @@
+{
+  "title": "Untitled Project",
+  "description": "",
+  "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+  "htmlAttrs": "lang=\"en\" class=\"\"",
+  "tags": [],
+  "activeEditor": "markup",
+  "markup": {
+    "language": "html",
+    "content": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Bingo Payment Mock Tester</title>\n    <style>\n        body { font-family: Arial, sans-serif; background: #121212; color: #fff; text-align: center; padding: 20px; }\n        .card { background: #1e1e1e; max-width: 400px; margin: 40px auto; padding: 30px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.3); }\n        select, input, button { width: 100%; padding: 12px; margin: 10px 0; border-radius: 6px; border: none; font-size: 16px; box-sizing: border-box; }\n        input, select { background: #2a2a2a; color: #fff; }\n        button { background: #0088cc; color: white; font-weight: bold; cursor: pointer; }\n        button:hover { background: #0077b3; }\n    </style>\n</head>\n<body>\n\n    <div class=\"card\">\n        <h2>🎰 Bingo Slot Selector</h2>\n        <p>Mock payment portal for testing the bot</p>\n        \n        <label for=\"slot\">Choose Bingo Slot:</label>\n        <select id=\"slot\">\n            <option value=\"slot05\">Slot #05</option>\n            <option value=\"slot12\">Slot #12</option>\n            <option value=\"slot27\">Slot #27</option>\n            <option value=\"slot45\">Slot #45</option>\n        </select>\n\n        <label for=\"amount\">Mock Amount ($):</label>\n        <input type=\"number\" id=\"amount\" value=\"10\" min=\"1\">\n\n        <button onclick=\"redirectToBot()\">🚀 Pay & Verify via Bot</button>\n    </div>\n\n    <script>\n        function redirectToBot() {\n            const slot = document.getElementById('slot').value;\n            const amount = document.getElementById('amount').value;\n            const botUsername = \"Testi_Bingo_bot\";\n            \n            // Encode selection details directly into the deep link payload\n            const startPayload = `${slot}_amt${amount}`;\n            const telegramUrl = `https://t.me/${botUsername}?start=${startPayload}`;\n            \n            window.location.href = telegramUrl;\n        }\n    </script>\n\n</body>\n</html>\n"
+  },
+  "style": {
+    "language": "css",
+    "content": ""
+  },
+  "script": {
+    "language": "javascript",
+    "content": ""
+  },
+  "stylesheets": [],
+  "scripts": [],
+  "cssPreset": "",
+  "processors": [],
+  "customSettings": {},
+  "imports": {},
+  "types": {},
+  "tests": {
+    "language": "typescript",
+    "content": ""
+  },
+  "version": "49"
+}
